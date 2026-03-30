@@ -1,0 +1,182 @@
+body{
+    background-color: #CCCCCC;
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.main{
+    margin:auto;
+    padding:0px;
+    border:#FF0000 dotted 1px;
+    width: 1000px;
+    background-image: u;
+}
+.banner{
+    margin:auto;
+    padding: 0;
+    width: 1000px;
+    height: 200px;
+    background-image: url(./HinhAnh/backgroundbanh.jpg);
+}
+.banner span{
+    position: absolute; 
+    top: 13%; left: 70%; 
+    transform: translate(-50%, -50%); 
+    font-size: 50px; 
+    color: rgb(113, 38, 10);
+    font-weight: 600;
+    /* text-shadow: 2px 2px 4px black; */
+}
+.banner p{
+    position: absolute; 
+    top: 16%; left: 70%; 
+    transform: translate(-50%, -50%); 
+    font-size: 20px; 
+    color: rgb(113, 38, 10);
+   
+    /* text-shadow: 2px 2px 4px black; */
+}
+.menu{
+    /* background-image:url(./HinhAnh/backgroundbanh.jpg) ;
+    background-repeat: repeat; */
+    height: 35px;
+    background-color:rgb(113, 38, 10);
+}
+.menu a{
+    text-decoration: none;
+    color:#FFF;
+    font-size: 13px;
+    font-weight: bold;
+    width:120px;
+    float: left;
+    text-align: center;
+    margin: 0px;
+    padding:10px 0px 10px 0px;
+}
+.menu a:hover{
+    font-weight: bold;
+    color:#FF0;
+    background-color: #F00;
+}
+
+.clear{
+    clear:both;
+}
+.trai{
+    background-color: #FFFFFF;
+    border:1px solid #888888;
+    float: left;
+    margin-top:5px;
+    width: 220px;
+    padding:0px;
+    min-height: 1135px;
+    font-family: 'Times New Roman', Times, serif;
+   
+}
+.trai h3{
+    text-transform: uppercase;
+    font-weight: bold;
+    text-align: center;
+    vertical-align: top;
+    font-size: 16px;
+    color: rgb(113, 38, 10);
+}
+.trai ul{
+    list-style: square;
+}
+.trai ul>li{
+    text-transform: uppercase;
+    font-weight: 900;
+    padding:5px;
+}
+.trai ul>li>ul{
+    list-style:circle;
+}
+.trai ul>li>ul>li{
+    text-transform: capitalize;
+    font-weight: normal;
+}
+.trai ul>li>a{
+    text-decoration: none;
+    font-size: 15px;
+    color: rgb(70, 23, 6);
+}
+.trai ul>li>a:hover{
+    text-decoration: underline;
+    color: #FF0000;
+}
+.phai{
+    float: left;
+    margin:5px;
+    width: 765px;
+}
+.phai h1{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.slide{
+    width: 700px;
+}
+.sanpham{
+    margin: 0px;
+}
+.sanpham h1{
+    font-variant: small-caps;
+    font-size: 20px;
+    color:rgb(70, 23, 6);
+    margin:0px;
+    margin-left: 10px;
+}
+.box-san-pham{
+    width: 235px;
+    background: #fff;
+    float: left;
+    margin:10px 5px;
+    text-align: center;
+    padding: 5px 5px;
+    height: 390px;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+
+.ten-san-pham{
+    font-size: 20px;
+    margin:0px;
+}
+.gia{
+    font-size: 15px;
+    font-weight: bold;
+}
+.footer{
+    background-color: #FFFFFF;
+}
+.menuduoi{
+    height: 38px;
+    line-height: 38px;
+    font-family: tahoma;
+    font-size: 11px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+.menuduoi a{
+    text-align: center;
+    float: right;
+    width: 120px;
+    color:#000099;
+    text-decoration: none;
+}
+.menuduoi a:hover{
+    color:#FF0000;
+    text-decoration: none;
+}
+button{
+    background-color: rgb(244, 162, 10);
+    color: #FFF;
+    border: 5px;
+    padding: 5px;
+}
+.anh-san-pham{
+    width: 220px;
+}
+.footer p{
+    font-weight: bold;
+    font-size: 15px;
+}
