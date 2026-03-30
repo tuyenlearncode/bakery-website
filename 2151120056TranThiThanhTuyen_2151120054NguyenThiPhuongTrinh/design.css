@@ -1,0 +1,326 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500&family=Roboto&display=swap');
+
+
+
+
+*{
+    box-sizing: border-box;
+
+}
+body
+{
+    /* font-family: Arial;  */
+    background: #f0f2f4;
+    padding: 0;
+    margin: 0;
+
+}
+header{
+    background-image: url("./images/backgroundbanh.jpg");
+    width: auto;
+    height: 180px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-align: center;
+    
+    
+}
+header h1 {
+    color: rgb(138, 50, 50);
+    font-size: 50px;
+    padding: 20px;
+    margin: 0px;
+}
+header p {
+    color: rgb(138, 50, 50);
+    font-size: 25px;
+    margin: 0px;
+   
+}
+
+
+/* ========================================== */
+/* .top-right{
+    position: absolute;
+    top:0px;
+    right:0px;
+    background-color: #603416;
+    font-size: 16px;
+    font-family: "montserrat";
+   
+} */
+.top-right > a {
+    float:left;
+    display: block;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 10px 12px;
+    text-decoration: none;
+}
+.top-right a:hover {
+    background-color: #c56035;
+    color: white;
+}
+/* ================================================ */
+/* Thanh tiêu đề */
+nav .top-right{
+   
+   float:right;
+}
+nav
+{
+    background-color: #603416;
+    font-family: "montserrat";
+    margin: 0;
+
+}
+nav .topnav ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+nav .topnav ul li{
+    float:left;
+}
+nav .topnav .search{
+    float:right;
+    padding:12px;
+    padding-right: 30px;
+    margin:0;
+
+}
+nav .topnav .search button{
+    font-family: "montserrat";
+    background-color: white;
+    color: #603416;
+  
+    border-radius: 4px;
+}
+
+nav .topnav .search {
+    font-family: "montserrat"; 
+}
+nav .topnav .search input{
+    font-family: "montserrat";
+    border-radius: 4px;
+  
+    
+}
+
+/*  */
+
+nav .topnav {
+    overflow: hidden;
+    /* background-color: #603416; */
+    font-family: "montserrat";
+   
+}
+/* Định dạng link điều hướng */
+nav .topnav a {
+    /* float:left; */
+    display: block;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+   
+}
+/* Thay đổi màu liên kết khi di chuột qua */
+nav .topnav a:hover {
+    background-color: #c56035;
+    color: white;
+}
+
+/* Tạo hai cột không bằng nhau, float cạnh nhau */
+/* cột trái */
+.leftcolumn {
+    float:left;
+    width: 75%;
+    font-family: "montserrat";
+}
+/* Cột phải */
+.rightcolumn {
+    float: left;
+    width: 25%;
+    background-color: #ab5f2c;
+    padding: 20px;
+    font-family: "montserrat";
+
+
+}
+/* Hình ảnh */
+.images {
+    height: 275px;
+    border-radius: 5px;
+}
+/* Thêm định dạng thẻ cho bài viết */
+.card-news {
+    width: calc((100%-20px)/3);
+    background-color: white;
+    padding: 20px; margin: 20px;
+    float:left;
+    border-radius: 10px;
+    box-shadow: 4px 10px 20px 2px rgba(0, 0, 0, .2);
+    font-family: "montserrat";
+}
+/* Clear float khác sau các cột */
+.row:after {
+    content:"";
+    display: table; clear:both;
+}
+/* Thêm định dạng thẻ nội dung thêm */
+/* ================================================ */
+/* footer */
+.footer > footer {
+    border-top:5px double rgb(54, 2, 2);
+    line-height:50px;
+    background-color:white;
+    text-align:center;
+    font-variant:small-caps;
+    font-family: 'Times New Roman';
+    color:#ab5f2c;
+    font-size: 20px;
+    clear:both;
+}
+/* ====================================================== */
+.card {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-top: 20px;
+    text-align: center;
+}
+.card:first-child{
+    margin-top: 0;
+}
+/*nội dung thêm  */
+.card a {
+    text-decoration: none;
+}
+.card h3 {
+    margin-top: 0;
+}
+/*  */
+
+
+.row {
+    min-height: 100vh;
+}
+
+.rightcolumn {
+    min-height: 100%;
+}
+
+/*  */
+/* Bố cục linh hoạt: các cột xếp chồng lên nhau thay vì cạnh nhau khi màn hình
+có chiều rộng dưới 700px */
+@media screen and (max-width: 700px) {
+    .leftcolumn {
+    width: 100%;
+    padding: 0;
+    
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    }
+    .rightcolumn {
+        width: 100%;
+        padding: 0;    
+    }
+    .card-news{
+        display:flex;
+        flex-direction: column;
+        align-items: center;
+        width:80%;
+    }
+    }
+    /* Bố cục linh hoạt: Thanh menu điều hướng xếp chồng lên nhau thay vì cạnh nhau
+    khi màn hình có chiều rộng dưới 300px */
+    @media screen and (max-width: 300px) {
+    .topnav a {float: none;
+    width: 100%;
+    }
+    }
+    /*Nút bấm mua hàng*/
+    .buy-button {
+        padding: 10px 20px;
+        font-size: 18px;
+        background-color: rgb(104, 43, 43);
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+    
+    .buy-button:hover {
+        background-color: rgb(236, 120, 120);
+    }
+    
+    .buy-button:active {    
+        background-color: rgb(138, 50, 50);
+    }
+    .details {
+        margin-bottom: 20px;
+    }
+      
+    .questions {
+        cursor: pointer;
+        background-color: #f5f5f5;
+        padding: 10px;
+        outline: none;
+        user-select: none;
+        border: 1px solid #ccc;
+        margin:5px 5px 0px 5px;
+      }
+      
+      .questions::marker {
+        content: "❔ ";
+        color: #000;
+        font-size: 12px;
+        margin-right: 5px;
+      }
+      
+      .questions::-webkit-details-marker {
+        display: none;
+      }
+      
+      .answer {
+        padding: 10px;
+        background-color: #f5f5f5;
+        margin:0px 5px 0px 5px;
+      }
+      .box {
+        width: 120px;
+        /* background-color:white; */
+        padding: 1px;
+        /* border: 1px solid #ccc; */
+        border-radius: 5px;    
+        margin:10px;
+      }
+      
+      .box-title {
+        font-size: 15px;
+      }
+      
+      .box-content {
+        margin-bottom: 0;
+      }
+      .custom-table {
+        border-collapse: collapse;
+        margin:5px;
+      }
+      
+      .custom-table th,
+      .custom-table td {
+        padding: 8px;
+        text-align: left;
+        border: 1px solid rgb(138, 130, 130);
+      }
+      
+      .custom-table thead th {
+        background-color: #b1bcc5;
+      }
+      
+      .custom-table tbody tr:nth-child(even) {
+        background-color: #d9e5e7;
+      }

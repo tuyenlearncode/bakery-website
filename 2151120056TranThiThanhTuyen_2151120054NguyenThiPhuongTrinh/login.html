@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+    <title>Login Form</title>
+</head>
+<body>
+    <div class="container" >
+
+        <div  class="login-section">
+            <div style="background-color: #fff;"  class="form-box register">
+                <h2>Welcome</h2>
+                <div class="input-box">
+                    <input type="text" id="register-name" required>
+                    <label for="register-name">Name</label>
+                </div>
+                <div class="input-box">
+                    <input type="email" id="register-email" required>
+                    <label for="register-email">Email</label>
+                </div>
+                <div class="input-box">
+                    <input type="password" id="register-password" required>
+                    <label for="register-password">Password</label>
+                </div>
+                <div class="input-box" style="border-bottom: none;">
+                    <button class="btn">Register</button>
+                </div>
+                <div class="term-codition">
+                    <label for=""><input type="checkbox" name="" id="">Yes,
+                    I agree with this term and condition</label>
+                </div>
+                <div class="account-login">
+                    <label for="">Already have an account? <a href="#" class="login-link">Login</a></label>
+                </div>
+            </div>
+
+            <div style="background-color: white;" class="form-box login">
+                <h2>Login In</h2>
+                
+                <div class="input-box">
+                    <input type="email" id="login-email" required>
+                    <label for="login-email">Email</label>
+                </div>
+                <div class="input-box">
+                    <input type="password" id="login-password" required>
+                    <label for="login-password">Password</label>
+                </div>
+                <div class="input-box" style="border-bottom: none;">
+                    <button class="btn">Login</button>
+                </div>
+                <div class="term-codition login">
+                    <label for=""><input type="checkbox" name="" id="">
+                    Remember <a href="#">Foget Password</a></label>
+                </div>
+                <div class="account-login">
+                    <label for="">Create an account <a href="#" class="register-link">Sign up</a></label>
+                </div>
+            </div>
+        </div>  
+    </div>
+  
+
+    <script>
+        const listDeliveryInput = document.querySelectorAll(
+        ".container .login-section .input-box input"
+      );
+
+      listDeliveryInput.forEach((item) => {
+        item.addEventListener("focusout", (e) => {
+          if (e.target.value == "") {
+            e.target.classList.remove("has-value");
+          } else {
+            e.target.classList.add("has-value");
+          }
+        });
+      });
+      const loginSection = document.querySelector('.login-section');
+    const loginLink = document.querySelector('.login-link');
+    const registerLink = document.querySelector('.register-link');
+
+    loginLink.addEventListener('click', () => {
+    loginSection.classList.add('active');
+    })
+
+    registerLink.addEventListener('click', () => {
+    loginSection.classList.remove('active');
+    })
+    </script>
+</body>
+</html>
